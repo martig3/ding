@@ -6,6 +6,7 @@ services:
     environment:
       DISCORD_TOKEN: ${DISCORD_TOKEN:?set DISCORD_TOKEN in .env or your shell}
       DATABASE_URL: sqlite:/data/ding.db
+      UPDATE_INTERVAL_SECS: ${UPDATE_INTERVAL_SECS:-60}
       # RUST_LOG: info
     volumes:
       - ding-data:/data
